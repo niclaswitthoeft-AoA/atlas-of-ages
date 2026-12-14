@@ -1,9 +1,9 @@
 @font-face{font-family:Alegreya;src:url(fonts/Alegreya-VF.woff) format("woff");font-weight:400 900;font-display:swap}
-@font-face{font-family:"Source Sans 3";src:url(fonts/SourceSans3-VF.woff) format("woff");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Atlas Sans";src:url(fonts/AtlasSans-VF.woff) format("woff");font-weight:200 900;font-display:swap}
 :root{--paper:#f4ead3;--paper2:#ece0c4;--card:#f8f0dd;--line:#dccb9f;--ink:#2c241d;--soft:#6b5a48;--brass:#c89a3c;--brass2:#e8c46e;
 --leather:#221b15;--night:#17120e;--panel:#211a14;--edge:#3b2f23;--cream:#f1e6cf;--mute:#cdbd9e}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 "Source Sans 3",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 "Atlas Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.15;margin:0 0 .45em}h2{font-size:clamp(30px,3.6vw,44px)}h3{font-size:22px}
 a{color:#8a5a12}img{display:block;max-width:100%;height:auto}
 
@@ -14,12 +14,12 @@ header a{color:var(--cream);text-decoration:none}.brand{display:flex;align-items
 nav a.on,nav a:hover{opacity:1;box-shadow:inset 0 -2px 0 var(--brass)}
 
 .inner{max-width:1040px;margin:0 auto;padding:0 24px}
-.kicker{font:700 13px "Source Sans 3",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#a87a26;margin:0 0 12px}
+.kicker{font:700 13px "Atlas Sans",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#a87a26;margin:0 0 12px}
 .head{text-align:center;max-width:700px;margin:0 auto 44px}
 .head h2::after{content:"";display:block;width:64px;height:2px;margin:20px auto 0;background:linear-gradient(90deg,transparent,var(--brass),transparent)}
 .head p{color:var(--soft);font-size:19px;margin:20px auto 0}
 .head h2,.closing h2,.tiers7 p,.cards p,.steps4 p{text-wrap:balance}.head p,.duo p,.tiles span{text-wrap:pretty}
-.button{display:inline-block;background:linear-gradient(#e6c06c,#c89a3c);color:#2a1f12;padding:13px 28px;border-radius:999px;font:700 17px "Source Sans 3",system-ui,sans-serif;
+.button{display:inline-block;background:linear-gradient(#e6c06c,#c89a3c);color:#2a1f12;padding:13px 28px;border-radius:999px;font:700 17px "Atlas Sans",system-ui,sans-serif;
 text-decoration:none;letter-spacing:.01em;box-shadow:0 2px 0 #8a6322,0 10px 26px rgba(0,0,0,.28);transition:transform .15s,box-shadow .15s}
 .button:hover{transform:translateY(-2px);box-shadow:0 2px 0 #8a6322,0 14px 30px rgba(0,0,0,.32)}.button.big{font-size:19px;padding:16px 40px}
 
